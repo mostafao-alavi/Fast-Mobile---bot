@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Saira:wght@300;400;500;600;700;800;900&family=Saira+Condensed:wght@400;700;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Saira", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Lilita One", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* ==========================================
+   Supercell Store Design Tokens & Classes
+   ========================================== */
+
+/* Authentic Supercell Store Card Panel (replacing rustic wood panel with sleek web card) */
+.clash-wood-panel {
+  background: #141a30; /* Sleek deep navy */
+  border: 2px solid #232e54; /* Clean slate-blue border */
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.clash-wood-panel:hover {
+  border-color: #3b4e8c;
+  box-shadow: 0 12px 35px rgba(0, 102, 255, 0.15), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+}
+
+.clash-gold-border {
+  border: 2.5px solid #ffcc00; /* Crisp gold border */
+  box-shadow: 0 0 15px rgba(255, 204, 0, 0.15);
+}
+
+.clash-gold-gradient {
+  background: linear-gradient(135deg, #ffe57f 0%, #ffd54f 50%, #ffb300 100%);
+}
+
+/* Authentic 3D Rounded Supercell Store Buttons */
+.clash-btn-yellow {
+  background: linear-gradient(180deg, #ffd300 0%, #ff9d00 100%);
+  border: 2px solid #502700;
+  border-bottom: 5px solid #bd5300;
+  color: #3d1b00;
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  border-radius: 9999px; /* Rounded pill style */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: all 0.1s ease;
+  letter-spacing: 0.03em;
+}
+
+.clash-btn-yellow:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.35);
+}
+
+.clash-btn-yellow:active {
+  border-bottom-width: 2px;
+  transform: translateY(3px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.clash-btn-blue {
+  background: linear-gradient(180deg, #00d2ff 0%, #0055ff 100%);
+  border: 2px solid #001f4d;
+  border-bottom: 5px solid #002db3;
+  color: white;
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  border-radius: 9999px; /* Rounded pill style */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: all 0.1s ease;
+  letter-spacing: 0.03em;
+}
+
+.clash-btn-blue:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.35);
+}
+
+.clash-btn-blue:active {
+  border-bottom-width: 2px;
+  transform: translateY(3px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.clash-btn-purple {
+  background: linear-gradient(180deg, #f054ff 0%, #9000ff 100%);
+  border: 2px solid #2d004d;
+  border-bottom: 5px solid #5900b3;
+  color: white;
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  border-radius: 9999px; /* Rounded pill style */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: all 0.1s ease;
+  letter-spacing: 0.03em;
+}
+
+.clash-btn-purple:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.35);
+}
+
+.clash-btn-purple:active {
+  border-bottom-width: 2px;
+  transform: translateY(3px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Supercell Store Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0e14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232e54;
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b4e8c;
+}
+
+:root {
+  --safe-area-inset-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pb-safe-bottom {
+  padding-bottom: calc(10px + var(--safe-area-inset-bottom));
+}

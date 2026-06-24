@@ -1,0 +1,6 @@
+{
+  "name": "Fast Mobile",
+  "description": "پلتفرم مچمیکینگ P2P خودکار و برق‌آسای کلش رویال منحصراً برای مینی‌اپ تلگرام",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
